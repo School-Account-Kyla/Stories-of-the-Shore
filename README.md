@@ -15,9 +15,9 @@ You play as **Elias Navarro**, a retired investigative reporter whose quiet life
 
 ## Group Members
 
-- Member 1 (name)
-- Member 2 (name)
-- Member 3 (name)
+- Cainday, Kyla Louren
+- Ganchoon, Kevin Martin
+- Montaño, Kraven
 
 ## Data Structures and Algorithms Used
 
