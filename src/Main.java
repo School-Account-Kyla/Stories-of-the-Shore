@@ -686,7 +686,7 @@ public class Main {
     public void discovery() {
         position = "discovery";
         showScene(
-                "/images/discover.jpg",
+                "/images/discovery.jpg",
                 "Narrator",
                 "As dusk settles over the bay, a thick brown stream pours from the factory pipe and spreads slowly into the water, staining the shallows like ink spilled across a map. "
                         + "Nobody is watching, and, Elias realizes with a bitter twist in his stomach, nobody ever is.\n\n"
