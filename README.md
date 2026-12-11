@@ -15,9 +15,9 @@ You play as **Elias Navarro**, a retired investigative reporter whose quiet life
 
 ## Group Members
 
-- Cainday, Kyla Louren
-- Ganchoon, Kevin Martin
-- Montaño, Kraven
+- Member 1 (name)
+- Member 2 (name)
+- Member 3 (name)
 
 ## Data Structures and Algorithms Used
 
@@ -42,13 +42,13 @@ You play as **Elias Navarro**, a retired investigative reporter whose quiet life
 ```
 Stories-of-the-Shore/
 ├── src/
-│   └── Main.java            # Game logic, UI, and story scenes
-├── images/                  # Scene images (start.jpg, beach.jpg, breakin.png, placeholder.jpg)
+│   ├── Main.java            # Game logic, UI, and story scenes
+│   └── images/              # Scene images (start.jpg, beach.jpg, ...)
 ├── README.md
 └── .gitignore
 ```
 
-> Scene images are loaded from the `/images/` path, so keep that folder where the project expects it (on the classpath / marked as a resources root).
+> Scene images are loaded from the `/images/` path on the classpath, so the `images` folder must stay inside `src`.
 
 ## How to Run
 
@@ -57,16 +57,16 @@ Stories-of-the-Shore/
 1. Clone the repository:
    **File → New → Project from Version Control**, then paste the repository URL.
 2. Make sure a JDK is selected under **File → Project Structure → Project SDK**.
-3. Make sure the `images` folder is available on the classpath. If images don't appear, right-click the folder that contains `images` and choose **Mark Directory as → Resources Root**.
+3. Make sure `src` is marked as the Sources Root (right-click `src` → **Mark Directory as → Sources Root**) so the images in `src/images` are found.
 4. Open `src/Main.java` and click the green **Run** button next to `main`.
 
 ### From the command line
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/School-Account-Kyla/Stories-of-the-Shore.git
 cd Stories-of-the-Shore
-javac -d out src/*.java
-cp -r images out/        # on Windows: xcopy images out\images /E /I
+javac -d out src/Main.java
+cp -r src/images out/        # on Windows: xcopy src\images out\images /E /I
 java -cp out Main
 ```
 
