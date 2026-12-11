@@ -832,7 +832,7 @@ public class Main {
     public void breakInPhoto() {
         position = "breakInPhoto";
         showScene(
-                "/images/photo.png",
+                "/images/photo.jng",
                 "Narrator",
                 "Click, click, click. Page after page passes beneath his camera, full of dumping volumes, dates, and signatures, every line of it contradicting the factory's glossy public reports. "
                         + "He slips back out the way he came, quiet as a shadow, or almost, because just as he reaches the fence a guard's flashlight sweeps across the wall behind him.   (+1 Heat, EVIDENCE)",
