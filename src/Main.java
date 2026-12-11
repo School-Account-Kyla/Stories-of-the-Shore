@@ -659,7 +659,7 @@ public class Main {
     public void fishing() {
         position = "fishing";
         showScene(
-                "/images/fishing.jpg",
+                "/images/fish.jpg",
                 "Elias",
                 "He settles into his lucky chair, fishing pole in hand, tucked perfectly beneath the shade of his umbrella at just the right distance from the water for a long and leisurely afternoon. "
                         + "Then comes a sudden tug, and he hauls up a fish with open sores along its belly, the water dripping from its scales smelling strongly of oil.\n\n"
