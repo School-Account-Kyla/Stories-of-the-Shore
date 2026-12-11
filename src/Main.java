@@ -645,7 +645,7 @@ public class Main {
     public void coral() {
         position = "coral";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/coral.jpg",
                 "Elias",
                 "He slips into the cool water with his old snorkel and drifts toward the reef he has loved for years, but his heart sinks the moment the coral comes into view. "
                         + "Where there were once vivid colors and darting schools of fish, there is now only a bleached, ghostly white, and the water is eerily still, as though the sea itself were holding its breath.\n\n"
@@ -659,7 +659,7 @@ public class Main {
     public void fishing() {
         position = "fishing";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/fishing.jpg",
                 "Elias",
                 "He settles into his lucky chair, fishing pole in hand, tucked perfectly beneath the shade of his umbrella at just the right distance from the water for a long and leisurely afternoon. "
                         + "Then comes a sudden tug, and he hauls up a fish with open sores along its belly, the water dripping from its scales smelling strongly of oil.\n\n"
@@ -673,7 +673,7 @@ public class Main {
     public void smell() {
         position = "smell";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/smell.jpg",
                 "Narrator",
                 "The wind carries a sharp, sour stink that smells like old pennies and bleach, creeping into the air and spoiling what should have been a peaceful morning. "
                         + "Elias follows it along the shoreline, step after careful step, until the golden sand fades into a dull gray and the waves begin to foam against his boots.\n\n"
@@ -686,7 +686,7 @@ public class Main {
     public void discovery() {
         position = "discovery";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/discover.jpg",
                 "Narrator",
                 "As dusk settles over the bay, a thick brown stream pours from the factory pipe and spreads slowly into the water, staining the shallows like ink spilled across a map. "
                         + "Nobody is watching, and, Elias realizes with a bitter twist in his stomach, nobody ever is.\n\n"
@@ -701,7 +701,7 @@ public class Main {
     public void gate() {
         position = "gate";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/gate.jpg",
                 "Security Guard",
                 "\"Private property, old man. Whatever you think you saw out there, you didn't see it. Now get lost, or I call the police.\"\n\n"
                         + "The guard stares at Elias for a long, cold moment, memorising every line of his face, and Elias walks away realizing he has learned absolutely nothing while the factory has learned exactly who he is.   (+1 Heat)",
@@ -713,7 +713,7 @@ public class Main {
     public void authorities() {
         position = "authorities";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/authority.jpg",
                 "Narrator",
                 "The next morning Elias stands inside the municipal hall, where the air smells of floor polish and old paperwork. "
                         + "The factory has only been there for a few months, yet its permits already hang neatly framed on the wall, as though they had been waiting there for years.\n\n"
@@ -728,7 +728,7 @@ public class Main {
     public void refused() {
         position = "refused";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/refused.jpg",
                 "Officer Tomas",
                 "\"Sir, the factory's permits are completely valid. If you'd like to file a formal complaint, we'll be happy to review it in six to eight months.\" "
                         + "He is already reaching for his phone before Elias has even finished explaining.\n\n"
@@ -743,7 +743,7 @@ public class Main {
     public void article() {
         position = "article";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/article.jpg",
                 "Narrator",
                 "Elias's old editor agrees to run the piece, but it lands on page eleven, buried between the weather forecast and a recipe for fish stew, and few people read it. "
                         + "One reader does, however, and that night a folded note slides quietly under Elias's door:\n\n"
@@ -766,7 +766,7 @@ public class Main {
         lastNote = "";
 
         showScene(
-                "/images/placeholder.jpg",
+                "/images/hub.jpg",
                 "Elias",
                 note + "Back at the cottage, Elias spreads his notes, photographs, and half-finished sketches across the kitchen table while the evening light fades through the window. "
                         + "The shareholders' meeting is only three days away, and he knows the factory will never be more exposed than when its owners are standing in front of the cameras.\n\n"
@@ -778,7 +778,7 @@ public class Main {
     public void community() {
         position = "community";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/community.jpg",
                 "Narrator",
                 "Word spreads through the village faster than any newspaper ever could, and by Saturday morning forty villagers have shown up with gloves and sacks, "
                         + "kids dragging old nets across the sand while grandmothers sit in circles sorting plastic from glass.\n\n"
@@ -791,7 +791,7 @@ public class Main {
     public void mara() {
         position = "mara";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/mara.jpg",
                 "Mara Lim",
                 "She is a young process engineer sitting in the corner booth, her hands trembling around a cup of coffee that has long since gone cold. "
                         + "\"They run the pumps at night and falsify the waste logs,\" she says in a low voice, glancing at the door. \"I have copies. I just... I need this job.\"\n\n"
@@ -805,7 +805,7 @@ public class Main {
     public void breakIn() {
         position = "breakIn";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/breakin.jpg",
                 "Narrator",
                 "At midnight, with only the moon and the hum of distant machinery for company, Elias slips through a gap in the fence and pushes open a propped door, and suddenly he is standing inside the pump room. "
                         + "The air vibrates with the low drone of engines, a control panel glows faintly in the dark, and in the corner sits a filing cabinet marked 'DISCHARGE LOGS'.\n\n"
@@ -820,7 +820,7 @@ public class Main {
     public void breakInSmash() {
         position = "breakInSmash";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/smash.jpg",
                 "Narrator",
                 "He swings the crowbar once, twice, three times, and with a final groaning cough the great pump shudders and dies, so that for one night at least the bay will run clear. "
                         + "Then the alarm begins to wail, floodlights snap on across the yard, and a camera blinks red over Elias's shoulder as he scrambles through the fence and barely escapes into the dark.   (+2 Heat)",
@@ -832,7 +832,7 @@ public class Main {
     public void breakInPhoto() {
         position = "breakInPhoto";
         showScene(
-                "/images/breakin.png",
+                "/images/photo.png",
                 "Narrator",
                 "Click, click, click. Page after page passes beneath his camera, full of dumping volumes, dates, and signatures, every line of it contradicting the factory's glossy public reports. "
                         + "He slips back out the way he came, quiet as a shadow, or almost, because just as he reaches the fence a guard's flashlight sweeps across the wall behind him.   (+1 Heat, EVIDENCE)",
@@ -845,7 +845,7 @@ public class Main {
     public void climax() {
         position = "climax";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/climax.jpg",
                 "Director Aldana",
                 "The factory gates swing open with a heavy groan, and Director Aldana steps out in a pressed grey suit, flanked by a wall of security guards. "
                         + "Behind Elias the villagers gather in a restless crowd, phones raised and cameras ready, and the whole shoreline seems to hold its breath.\n\n"
@@ -860,7 +860,7 @@ public class Main {
     public void wavers() {
         position = "wavers";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/wavers.jpg",
                 "Director Aldana",
                 "With the cameras rolling, Aldana studies the logs in his hands, the angry faces of the villagers, and finally the young engineer standing quietly in the crowd, and slowly his confident jaw begins to tighten. "
                         + "\"If this goes to print, the company is finished,\" he says at last, his voice much lower than before. \"So tell me, journalist. What do you want?\"",
@@ -874,7 +874,7 @@ public class Main {
     public void endGood() {
         position = "endGood";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/goodend.jpg",
                 "GOOD ENDING: Clean Water",
                 "Aldana's board is terrified of the headlines, and Elias hands them a way out that none of them expected: convert the plant to water filtration, and let the very pipe that once poisoned the bay become the one that cleans it. "
                         + "Mara leads the redesign with a steady hand and a proud smile.\n\n"
@@ -889,7 +889,7 @@ public class Main {
     public void endBadSabotage() {
         position = "endBadSabotage";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/badendSab.jpg",
                 "BAD ENDING: Behind Bars",
                 "Words fail him, or perhaps his patience simply runs out, and Elias goes in after dark to smash what he could never argue away.\n\n"
                         + "By morning the police are pounding on his door, with charges of vandalism and breaking and entering already waiting, and within a week the pump is replaced as if nothing had happened. "
@@ -903,7 +903,7 @@ public class Main {
     public void endBadCaught() {
         position = "endBadCaught";
         showScene(
-                "/images/placeholder.jpg",
+                "/images/badendCaught.jpg",
                 "BAD ENDING: Caught on Camera",
                 "Aldana smiles, slow and sharp. \"Funny, Mr. Navarro, but I seem to have footage of you in my pump room the other night.\"\n\n"
                         + "The crowd falls silent, and every phone that had been raised in his defense slowly lowers. Elias's evidence is tainted, his credibility is gone in a single breath, "
